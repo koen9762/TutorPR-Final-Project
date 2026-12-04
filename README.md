@@ -17,7 +17,7 @@ JavaScript
 
 Installation and Use:
 
-1.Download and Unzip the folder in your file explorer
+1.Download and Unzip the "TutorPR.zip" folder in your file explorer
 2.Open index.html (Main Home Page)
 
 Website Structure:
